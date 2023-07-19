@@ -19,3 +19,11 @@
 * 서연 : git clone 및 branch 생성
 * 정연 : git clone 및 branch 생성
 * 세림 : MakePage 초안 구현
+
+## 📝 Sprint 1 - Day 3
+> 일시 : 23-07-19 수요일 23시    
+> 참가자 : 서연, 정연, 세림  
+### 작업 진행 상황 공유
+* 서연 : npm run dev 시도
+* 정연 : git pull, pull-request 연습
+* 세림 : input 입력 후, div 태그에 나타내기
